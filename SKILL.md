@@ -3,7 +3,7 @@ name: cn-enterprise-services
 description: Mainland China company-affairs copilot for foreign founders, solo operators, and admin staff. Use when the user needs to change, renew, or close a Chinese company's registration (address, business scope, legal representative, shareholders, company name, capital), file annual reports, handle the national e-license (电子营业执照), log in to provincial full-online registration portals, update tax or social-insurance registration, change a corporate bank account or seal, or apply for a food/business license. Covers the national unified login systems, document checklists, rejection handling, and downstream follow-ups. Trigger phrases include 工商变更, 迁址, 增项, 换法人, 注销, 年报, 电子营业执照, 联络员, 电子税务局, 对公账户, 印鉴, 食品经营许可证.
 ---
 
-# 中国企业办事助手 / China Enterprise Admin Copilot
+# 企业注册到拿证线上办理·AI一技通 / China Enterprise Admin Copilot
 
 帮一个在中国境内注册的公司，把「变更、年报、注销、许可、银行、税务、社保」这些政务事项从头跑到尾：判断该办什么、在哪办、带什么、会被什么卡住、办完之后还要连带改什么。
 
