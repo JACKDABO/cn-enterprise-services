@@ -9,7 +9,7 @@
 
 | 字段 | 填写内容 |
 |---|---|
-| **名称** | 企业注册到拿证线上办理·AI一技通 |
+| **名称** | 企业变更线上办理・AI 一技通 |
 | **英文名 / 包名** | cn-enterprise-services |
 | **版本** | v1.0.0 |
 | **一句话介绍** | 把中国公司变更、注销、年报、许可证、银行账户的办理流程，变成 AI 能一步步执行的清单。 |
@@ -77,7 +77,7 @@
 | 字段 | 填写内容 |
 |---|---|
 | **Repository name** | `cn-enterprise-services` |
-| **Description** | An Agent Skill for mainland China company admin: registration changes, deregistration, annual filings, licences, corporate bank accounts. 企业注册到拿证线上办理·AI一技通。 |
+| **Description** | An Agent Skill for mainland China company admin: registration changes, deregistration, annual filings, licences, corporate bank accounts. 企业变更线上办理・AI 一技通。 |
 | **Visibility** | Public |
 | **Initialize with README** | ❌ 不要勾（我们自带 README，勾了会冲突） |
 | **Add .gitignore** | ❌ 不要勾（自带） |
