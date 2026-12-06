@@ -1,4 +1,4 @@
-# 企业注册到拿证线上办理·AI一技通 / China Enterprise Admin Copilot
+# 企业变更线上办理・AI 一技通 / China Enterprise Admin Copilot
 
 一个开源的 Agent Skill：把中国大陆公司的**变更、注销、年报、许可、银行、税务**这些政务事项，从"不知道该问谁"整理成可执行的分步清单。
 
