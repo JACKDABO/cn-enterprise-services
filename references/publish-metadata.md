@@ -1,7 +1,7 @@
 # 发布元信息文案（复制粘贴用）
 
 > 炉子"发布管理"与 GitHub 仓库创建时需要的字段，本文全部填好，直接复制。
-> 上传前把 `<你的GitHub用户名>` 替换成实际账号。
+> 已发布：https://github.com/JACKDABO/cn-enterprise-services
 
 ---
 
@@ -26,7 +26,7 @@
 
 - **作者**：DABO（中国境内实体经营与品牌运营从业者）
 - **版本**：v1.0.0（2026-12-06）
-- **原始链接**：https://github.com/`<你的GitHub用户名>`/cn-enterprise-services
+- **原始链接**：https://github.com/JACKDABO/cn-enterprise-services
 - **来源说明**：基于作者以经办人身份完整跑通的公司迁址+经营范围增项、一般注销（含税务非正常户解除）、对公账户预留印鉴变更、食品经营许可办理等真实流程整理，非二手资料汇编。
 - **许可证**：MIT，可自由使用、修改、商用，保留版权声明即可。
 
